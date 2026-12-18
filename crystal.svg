@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+ <defs>
+  <linearGradient id="glass" x2=".8" y2="1">
+   <stop stop-color="#fff5d5"/><stop offset=".23" stop-color="#ffabb0"/><stop offset=".49" stop-color="#f05483"/><stop offset=".76" stop-color="#b42164"/><stop offset="1" stop-color="#ff9d93"/>
+  </linearGradient>
+  <linearGradient id="light" x2=".22" y2="1">
+   <stop stop-color="#fffce3"/><stop offset=".48" stop-color="#ffb5a3"/><stop offset="1" stop-color="#ff738b"/>
+  </linearGradient>
+  <linearGradient id="core" x1=".7" x2=".3" y2="1">
+   <stop stop-color="#fb7490"/><stop offset=".45" stop-color="#dc3269"/><stop offset="1" stop-color="#ffac94"/>
+  </linearGradient>
+ </defs>
+ <circle cx="50" cy="12" r="6.3" stroke="#ffd99b" stroke-width="2.6" fill="none"/>
+ <path d="M50 95 11 56 3 39 7 22 20 11 36 10 50 21 64 10 80 11 93 22 97 39 89 56Z" fill="url(#glass)" stroke="url(#light)" stroke-width="2.4" stroke-linejoin="round"/>
+ <path d="M50 32 68 23 84 38 73 58 50 78 27 58 16 38 32 23Z" fill="url(#core)"/>
+ <path d="M3 39 7 22 32 23 16 38ZM36 10 50 21 32 23ZM50 32 64 10 80 11 68 23ZM89 56 50 95 73 58ZM16 38 27 58 11 56Z" fill="url(#light)"/>
+ <path d="M36 10 32 23 7 22 20 11ZM80 11 93 22 68 23ZM3 39 16 38 11 56ZM84 38 97 39 89 56Z" fill="#ffffdd" opacity=".76"/>
+ <path d="M50 21 64 10 50 32 32 23ZM68 23 93 22 84 38ZM27 58 50 95 11 56ZM50 78 73 58 50 95Z" fill="#a00e4a" opacity=".66"/>
+ <path d="M7 22 20 11 36 10 50 21 64 10 80 11M11 56 50 95 89 56M16 38 32 23 50 32 68 23" stroke="#fff4cc" stroke-width="1.5" fill="none"/>
+ <path d="m22 8 2 12 12 2-12 2-2 12-2-12-12-2 12-2Z" fill="white"/>
+</svg>

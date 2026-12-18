@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <path id="wax" d="M47 4C56 2 59 7 66 7S79 10 82 17C86 24 93 23 94 33C95 39 92 42 95 49S98 61 93 67C89 72 92 79 82 83C76 85 75 91 67 92S58 91 52 94S41 95 34 92C27 89 21 91 16 83S8 79 7 68C6 62 1 59 4 50C6 45 4 39 6 34C9 27 13 27 15 21S23 11 30 11C38 11 38 6 47 4Z"/>
+    <path id="heart" d="M50 72C44 66 26 54 26 42C26 30 41 24 50 37C59 24 74 30 74 42C74 54 56 66 50 72Z"/>
+    <linearGradient id="rim" x1=".19" y1=".04" x2=".82" y2=".98">
+      <stop stop-color="#ffd1a9"/><stop offset=".08" stop-color="#f6847c"/><stop offset=".24" stop-color="#c62c4a"/><stop offset=".43" stop-color="#ae133a"/><stop offset=".74" stop-color="#89102e"/><stop offset=".93" stop-color="#ce3851"/><stop offset="1" stop-color="#6b0827"/>
+    </linearGradient>
+    <linearGradient id="press" x1=".2" y1=".13" x2=".8" y2=".87">
+      <stop stop-color="#76112c"/><stop offset=".5" stop-color="#a21b34"/><stop offset="1" stop-color="#ff9386"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".28" cy=".2" r=".85">
+      <stop stop-color="#ee5067"/><stop offset=".52" stop-color="#c52548"/><stop offset=".94" stop-color="#9c1037"/><stop offset="1" stop-color="#ae193c"/>
+    </radialGradient>
+    <linearGradient id="foil" x1=".18" y1="0" x2=".78" y2=".92">
+      <stop stop-color="#fff9dc"/><stop offset=".35" stop-color="#ffd4bc"/><stop offset=".7" stop-color="#ffafae"/><stop offset="1" stop-color="#f78586"/>
+    </linearGradient>
+  </defs>
+  <use xlink:href="#wax" y="2.5" fill="#650922"/>
+  <use xlink:href="#wax" fill="url(#rim)" stroke="#931331" stroke-width="1"/>
+  <path d="M9 39Q8 34 14 29M19 19Q22 14 30 14M42 9Q47 5 54 7M68 10Q75 10 78 16" stroke="#ffe0bd" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".55"/>
+  <circle cx="50" cy="49.5" r="37" fill="url(#press)"/>
+  <circle cx="50" cy="49.5" r="34.5" fill="url(#face)" stroke="url(#rim)" stroke-width="1.7"/>
+  <circle cx="50" cy="49.5" r="30.6" fill="none" stroke="url(#press)" stroke-width="1.1" opacity=".8"/>
+  <use xlink:href="#heart" y="3" x="1" fill="#740c29"/>
+  <use xlink:href="#heart" y="1.5" fill="#d15960"/>
+  <use xlink:href="#heart" fill="url(#foil)" stroke="url(#foil)" stroke-linejoin="round" stroke-width="1"/>
+  <path d="M29 42C29 35 36 30 42 34M53 37Q58 30 65 33" stroke="#fffce1" opacity=".88" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>

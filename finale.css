@@ -1,0 +1,19 @@
+#personal{padding:55px 4% 72px;background:radial-gradient(ellipse at 50% 62%,#7f315d91,transparent 65%)}
+#personal h2,#finale h2{font-size:clamp(32px,4.6vw,58px);text-wrap:balance;line-height:1.16}
+#personal .sign,#finale .sign{color:#ffb6c8}
+.reel{position:relative;width:min(84vw,39svh,398px);margin:44px auto 0;background:linear-gradient(130deg,#fff1ce,#ff9cb2 45%,#9668c5 73%,#ffe4b9);padding:3px;border-radius:22px;box-shadow:0 12px 48px #0e082699,0 0 70px #fd6e9a30}
+#greeting{display:block;width:100%;aspect-ratio:512/910;background:#0c0a19;border-radius:19px;object-fit:contain}
+.reel:after,.reel:before{content:'';position:absolute;pointer-events:none;filter:drop-shadow(0 0 8px #fa7e97a6)}
+.reel:after{top:-29px;right:-20px;width:78px;height:53px;background:url(hand.svg) center/contain no-repeat;transform:rotate(15deg)}
+.reel:before{top:72%;left:-22px;width:36px;height:36px;background:url(crystal.svg) center/contain no-repeat;transform:rotate(-18deg)}
+#direct{color:#ffdebc}
+#finale{padding:16svh 5%;overflow:hidden;background:radial-gradient(ellipse at center,#7a294e80,transparent 70%)}
+#finale .sign:first-child{font-size:clamp(21px,5vw,32px)}
+#finale .sign:last-of-type{margin-top:32px}
+#finale p{max-width:29ch;margin:26px auto}
+#finale:not([hidden])>*:not(.sparks){animation:rise .95s .2s both}
+#finale:not([hidden]) p{animation-delay:.65s}
+#finale:not([hidden]) p+.sign{animation-delay:1s;margin-top:30px}
+.sparks{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.sparks i{position:absolute;width:3px;height:3px;border-radius:50%;background:currentColor;box-shadow:0 0 7px currentColor}
+.sparks .heart{width:19px;height:19px;background:url(crystal.svg) center/contain;box-shadow:none}
